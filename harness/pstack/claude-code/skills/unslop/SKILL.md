@@ -11,7 +11,13 @@ Edit text to remove AI patterns. Scan for the patterns below, then rewrite. Pres
 Rule numbers are stable ids that other skills cite. A removed rule leaves a gap.
 
 3. No trailing "-ing" phrases that add no fact ("highlighting...", "ensuring...").
+
+<!-- Rule 4 removed. -->
+
 5. No vague attributions ("experts believe"). Name the source or delete.
+
+<!-- Rule 6 removed. -->
+
 7. No AI vocabulary: additionally, crucial, delve, enhance, foster, landscape, pivotal, showcase, testament, underscore, vibrant.
 8. Say "is" or "has", not "serves as", "stands as", "boasts", "features".
 9. No "not just X, but Y". State the point.
@@ -26,6 +32,9 @@ Rule numbers are stable ids that other skills cite. A removed rule leaves a gap.
 18. No decorative emojis.
 19. Straight quotes.
 20. No chatbot phrases ("I hope this helps!", "Let me know if...").
+
+<!-- Rule 21 removed. -->
+
 22. No praise or agreement openers. Respond directly.
 23. Cut filler. "In order to" becomes "to". Delete "it is important to note that".
 24. One hedge at most: "may".
